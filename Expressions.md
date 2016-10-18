@@ -4,10 +4,10 @@
 
 These are all expressions. They are used to specify a value.
 
-There are 2 type of expressions in `urmusic`:
+There are 2 types of expressions in `urmusic`:
 
 ## Constant value
-This is the simplest way. You just have directly type the value you want.
+This is the simplest way. You just have to directly type the value that you want.
 
 Examples:
 
