@@ -17,7 +17,7 @@ Examples:
     -43.86
 
 ## Variable value
-This is the more advanced way. Here, the value isn't directly typed. You have to type an expression using built-in variables and functions that will determine the value used each frame:
+This is the more advanced way. Here, the value isn't directly typed. You have to type an `expression` using built-in variables and functions that will determine the value used on each frame:
 
 Examples:
 
@@ -27,7 +27,7 @@ Examples:
     16 + 8
     0.02 * (rand() * 2 - 1) * clamp((maxlowval + 70) / 50, 0, 1)
 
-Yeah, `16 + 8` is considered as an expression, a constant expression. This kind of expression aren't recommended, because `urmusic` will re-evaluate it each frame, even if it won't change. You should directly type `24` instead.
+Yeah, `16 + 8` is considered as an expression, a constant expression. This kind of expression aren't recommended, because `urmusic` will re-evaluate it each frame, even if it won't change. You should directly type `24` for performance reasons.
 
 ### Reference
 Here's a list of all the built-int variables and functions available in `urmusic`:
