@@ -90,4 +90,14 @@ Let's call it `E`, and simulate the functions and variables such as `rand()` and
 
 Then, in this case, the expression will return `E = 0.001536`. Now, what does this expression do finally? Well, it's used in some presets to make everything "shake" with the bass! The first constant `0.02` is the shaking amount, `rand() * 2 - 1` returns a random number in the range `[-1.0; 1.0[`, and `clamp((maxlowval + 70) / 50, 0, 1)` returns a number in the range `[0.0; 1.0]` which is the bass "volume".
 
-If the expression is a string, then you should put it inside quotes or double-quotes: `'Just like this'`, `"Or like this"`
+## Strings
+
+### Direct string
+If the expression is a string, then you should put it inside quotes or double-quotes: `'Just like this'`, `"Or like this"`.
+
+### Advanced string
+Since an expression is parsed as JavaScript, you can use concatenations. It can be useful to customize your visualizer even more, or simply to debug:
+
+    "Song title: " + songtitle
+    "Progression: " + prettytime + " / " + prettyduration
+    "Value of csize: " + csize + "px"
