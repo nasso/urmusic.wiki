@@ -68,7 +68,7 @@ variable/function | description
 You can use all of these variables and functions in your expression. The expression is then parsed as JavaScript, so you can also use parentheses.
 
 #### Examples
-Let's get back our examples and interpret them:
+Let's get back our examples and manually interpret them:
 
     time = whatever, let's say 8 seconds = 8
     2 * pi = approximately 6.28318
