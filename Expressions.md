@@ -30,7 +30,7 @@ Examples:
 Yeah, `16 + 8` is considered as an expression, a constant expression. This kind of expression aren't recommended, because `urmusic` will re-evaluate it each frame, even if it won't change. You should directly type `24` for performance reasons.
 
 ### Reference
-Here's a list of all the built-int variables and functions available in `urmusic`:
+Here's a list of all the built-in variables and functions available in `urmusic`:
 
 variable/function | description
 :-----------------|:------------
@@ -65,10 +65,10 @@ variable/function | description
 `prettytime` | returns the current time of the track, formatted as `(hh:)mm:ss`.
 `prettyduration` | returns the duration of the track, formatted as `(hh:)mm:ss`.
 
-You can use all of these variables and functions in your expression. The expression is then parsed as JavaScript, so you can also use parentheses.
+You can use all of these variables and functions in your expression. It's then parsed as JavaScript, so you can also use parentheses.
 
 #### Examples
-Let's get back our examples and manually interpret them:
+Let's get back to our examples and manually interpret them:
 
     time = whatever, let's say 8 seconds = 8
     2 * pi = approximately 6.28318
